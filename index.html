@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Base Technologies | Premium Tech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <nav class="glass-nav">
+        <div class="logo">G-BASE <span>Tech</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="branch-tag">📍 Kinniya | Kuwait</div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glass-text">Ultimate Performance <br><span>G-Base Technologies</span></h1>
+            <p>Expert repairs, custom gaming rigs, and premium accessories in Sri Lanka & Kuwait.</p>
+            <div class="hero-btns">
+                <a href="https://wa.me/947524250000" class="btn primary">Build Your PC</a>
+                <a href="#services" class="btn secondary">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title">Professional Services</h2>
+        <div class="services-grid">
+            <div class="glass-card">
+                <i data-lucide="cpu"></i>
+                <h3>Hardware Repairs</h3>
+                <p>Specialized chip-level repairs for Laptops, Motherboards, and Hard Disks.</p>
+            </div>
+            <div class="glass-card">
+                <i data-lucide="monitor"></i>
+                <h3>Custom Builds</h3>
+                <p>Gaming, Education, and Business PCs tailored to your budget and needs.</p>
+            </div>
+            <div class="glass-card">
+                <i data-lucide="shield-check"></i>
+                <h3>Software & Security</h3>
+                <p>Windows updates, Driver installation, and Anti-Virus activation.</p>
+            </div>
+            <div class="glass-card">
+                <i data-lucide="hard-drive"></i>
+                <h3>Accessories</h3>
+                <p>High-speed NVMe SSDs, RAM, Gaming Keyboards, and Audio gear.</p>
+            </div>
+        </div>
+    </section>
+    <section id="builder" class="builder">
+        <h2 class="section-title">Build Your Custom Rig</h2>
+        <div class="glass-container builder-box">
+            <div class="builder-inputs">
+                <div class="input-group">
+                    <label>Select Purpose</label>
+                    <select id="purpose">
+                        <option value="Gaming">Gaming PC</option>
+                        <option value="Education">Education Purpose</option>
+                        <option value="Business">Business/Workstation</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Processor (CPU)</label>
+                    <select id="cpu">
+                        <option value="Core i5 / Ryzen 5">Core i5 / Ryzen 5 (Balanced)</option>
+                        <option value="Core i7 / Ryzen 7">Core i7 / Ryzen 7 (High Performance)</option>
+                        <option value="Core i9 / Ryzen 9">Core i9 / Ryzen 9 (The Beast)</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>RAM Memory</label>
+                    <select id="ram">
+                        <option value="8GB DDR4">8GB DDR4</option>
+                        <option value="16GB DDR4/DDR5">16GB DDR4/DDR5</option>
+                        <option value="32GB+ High Speed">32GB+ High Speed</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Storage (SSD/NVMe)</label>
+                    <select id="storage">
+                        <option value="256GB NVMe">256GB NVMe (Fast Boot)</option>
+                        <option value="512GB NVMe">512GB NVMe (Recommended)</option>
+                        <option value="1TB+ SSD">1TB+ SSD (Storage King)</option>
+                    </select>
+                </div>
+                <button onclick="sendOrder()" class="btn primary builder-btn">Get Quote via WhatsApp</button>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <div class="glass-container">
+            <div class="contact-info">
+                <h2>Get In Touch</h2>
+                <p>Visit us at our main branch or message us globally.</p>
+                <div class="info-item"><i data-lucide="phone"></i> +94 75 000 2425</div>
+                <div class="info-item"><i data-lucide="message-circle"></i> +94 75 2425 0000 (WhatsApp)</div>
+                <div class="info-item"><i data-lucide="mail"></i> gbase@gmail.com</div>
+                <div class="info-item"><i data-lucide="map-pin"></i> Main Street, Kinniya, Sri Lanka.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 G-Base Technologies. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function sendOrder() {
+            const purpose = document.getElementById('purpose').value;
+            const cpu = document.getElementById('cpu').value;
+            const ram = document.getElementById('ram').value;
+            const storage = document.getElementById('storage').value;
+
+            const message = `Hello G-Base Technologies! I want a quote for a custom PC:%0A%0A` +
+                `- Purpose: ${purpose}%0A` +
+                `- CPU: ${cpu}%0A` +
+                `- RAM: ${ram}%0A` +
+                `- Storage: ${storage}%0A%0A` +
+                `Please let me know the estimated price for the Kinniya/Kuwait branch.`;
+
+            // Opens WhatsApp with the formatted message
+            window.open(`https://wa.me/947524250000?text=${message}`, '_blank');
+        }
+
+    </script>
+    <script>
+        // 1. Initialize the Icons (Required for Lucide icons to appear)
+        lucide.createIcons();
+
+        // 2. PC Builder Function (From previous step)
+        function sendOrder() {
+            const purpose = document.getElementById('purpose').value;
+            const cpu = document.getElementById('cpu').value;
+            const ram = document.getElementById('ram').value;
+            const storage = document.getElementById('storage').value;
+
+            const message = `Hello G-Base Technologies! I want a quote for a custom PC:%0A%0A` +
+                `- Purpose: ${purpose}%0A` +
+                `- CPU: ${cpu}%0A` +
+                `- RAM: ${ram}%0A` +
+                `- Storage: ${storage}%0A%0A` +
+                `Please let me know the estimated price.`;
+
+            window.open(`https://wa.me/947524250000?text=${message}`, '_blank');
+        }
+
+        // 3. Updated JavaScript: Handling Item Orders (PASTE THIS HERE)
+        function buyItem(itemName) {
+            const message = `Hi G-Base Technologies! I'm interested in buying: ${itemName}. %0A%0ACan you share the latest models and prices?`;
+
+            // This opens WhatsApp with your specific number
+            window.open(`https://wa.me/947524250000?text=${message}`, '_blank');
+        }
+    </script>
+
+</body>
+
+</html>
